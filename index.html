@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for XR AI systems, modern C++, multimodal inference, distributed compute, embedded Linux, Android, GPU/HPC, and heterogeneous workload routing."
+    />
+    <title>Dev Kumar | XR AI Systems Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="signal-field" aria-hidden="true"></div>
+    <div class="site-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <nav class="nav-links" aria-label="Portfolio sections">
+          <a href="#runtime">Runtime</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </nav>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Modern C++ | Multimodal AI | Embedded Linux | Heterogeneous Compute</p>
+            <h1>
+              I build AI systems that coordinate work across
+              <span class="dynamic-line" data-dynamic-text>power-constrained devices.</span>
+            </h1>
+            <p class="hero-lede">
+              Staff-level software and systems engineer with 8+ years building performance-critical
+              systems, multimodal AI inference pipelines, distributed compute platforms, embedded
+              Linux services, Android applications, and hardware-aware software interfaces.
+            </p>
+            <div class="hero-actions" aria-label="Profile links">
+              <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">Explore GitHub</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <aside class="runtime-console" aria-label="Animated XR AI runtime map">
+            <div class="console-header">
+              <span class="live-dot"></span>
+              <span>runtime policy: latency + power</span>
+              <span class="mono">p95 &lt; 800ms</span>
+            </div>
+            <div class="device-mesh" aria-hidden="true">
+              <span class="mesh-node sensor">Sensors</span>
+              <span class="mesh-node xr">XR</span>
+              <span class="mesh-node phone">Phone</span>
+              <span class="mesh-node edge">Edge</span>
+              <span class="mesh-node cloud">Cloud</span>
+              <span class="mesh-core">Policy</span>
+              <span class="packet packet-one"></span>
+              <span class="packet packet-two"></span>
+              <span class="packet packet-three"></span>
+            </div>
+            <div class="console-log" aria-label="Example distributed AI execution log">
+              <p><span>route</span> multimodal frame to local NPU path when thermal budget is tight</p>
+              <p><span>sync</span> state exchange between wearable, XR device, and companion compute</p>
+              <p><span>profile</span> CPU/GPU critical path and move hot sections into C++ extensions</p>
+              <p><span>observe</span> tail latency, power envelope, throughput, and user-perceived delay</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="signal-band" aria-label="Systems proof points">
+          <div>
+            <span>35%</span>
+            <p>recommendation accuracy lift from multimodal inference and retrieval pipelines</p>
+          </div>
+          <div>
+            <span>40%</span>
+            <p>tail latency cut by performance profiling and critical-path optimization</p>
+          </div>
+          <div>
+            <span>99.99%</span>
+            <p>uptime across high-availability Linux and industrial data services</p>
+          </div>
+          <div>
+            <span>500K+</span>
+            <p>monthly requests supported by tuned Linux backend systems</p>
+          </div>
+        </section>
+
+        <section id="runtime" class="section-pad">
+          <div class="section-intro">
+            <p class="eyebrow">Distributed AI Runtime</p>
+            <h2>Personal AI feels instant only when the system underneath is disciplined.</h2>
+            <p>
+              The work I enjoy most lives at the boundary between model behavior and hardware
+              reality: moving multimodal data, coordinating devices, choosing the right compute
+              target, measuring tradeoffs, and making performance repeatable enough to trust.
+            </p>
+          </div>
+
+          <div class="diagram-panel">
+            <svg viewBox="0 0 1120 680" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">XR AI workload coordination diagram</title>
+              <desc id="diagram-desc">
+                A distributed AI runtime diagram showing multimodal sensing, preprocessing, workload policy,
+                device coordination, heterogeneous compute, and benchmark feedback.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" x2="100%" y1="0%" y2="0%">
+                  <stop offset="0%" stop-color="#5ee7ff" />
+                  <stop offset="48%" stop-color="#89f7a8" />
+                  <stop offset="100%" stop-color="#ffd166" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="rail" d="M82 336 H1038" />
+              <path class="rail active" d="M82 336 H1038" />
+              <path class="branch" d="M330 336 C330 216, 458 216, 458 148" />
+              <path class="branch" d="M560 336 C560 468, 704 468, 704 536" />
+              <path class="branch" d="M792 336 C792 216, 920 216, 920 148" />
+
+              <g class="diagram-node" transform="translate(24 270)">
+                <rect width="164" height="132" rx="10" />
+                <text x="82" y="42" text-anchor="middle">Multimodal</text>
+                <text x="82" y="72" text-anchor="middle">signals</text>
+                <text x="82" y="102" text-anchor="middle" class="node-note">vision | audio | context</text>
+              </g>
+
+              <g class="diagram-node amber" transform="translate(246 270)">
+                <rect width="168" height="132" rx="10" />
+                <text x="84" y="42" text-anchor="middle">Runtime</text>
+                <text x="84" y="72" text-anchor="middle">policy</text>
+                <text x="84" y="102" text-anchor="middle" class="node-note">latency | power | load</text>
+              </g>
+
+              <g class="diagram-node blue" transform="translate(476 270)">
+                <rect width="168" height="132" rx="10" />
+                <text x="84" y="42" text-anchor="middle">Device</text>
+                <text x="84" y="72" text-anchor="middle">coordination</text>
+                <text x="84" y="102" text-anchor="middle" class="node-note">protocols | state</text>
+              </g>
+
+              <g class="diagram-node green" transform="translate(704 270)">
+                <rect width="168" height="132" rx="10" />
+                <text x="84" y="42" text-anchor="middle">Heterogeneous</text>
+                <text x="84" y="72" text-anchor="middle">compute</text>
+                <text x="84" y="102" text-anchor="middle" class="node-note">CPU | GPU | NPU</text>
+              </g>
+
+              <g class="diagram-node rose" transform="translate(930 270)">
+                <rect width="168" height="132" rx="10" />
+                <text x="84" y="42" text-anchor="middle">Measured</text>
+                <text x="84" y="72" text-anchor="middle">experience</text>
+                <text x="84" y="102" text-anchor="middle" class="node-note">p95 | watts | fps</text>
+              </g>
+
+              <g class="diagram-node small blue" transform="translate(372 70)">
+                <rect width="176" height="108" rx="10" />
+                <text x="88" y="42" text-anchor="middle">C++ hot path</text>
+                <text x="88" y="74" text-anchor="middle" class="node-note">cache | zero-copy</text>
+              </g>
+
+              <g class="diagram-node small green" transform="translate(616 510)">
+                <rect width="176" height="108" rx="10" />
+                <text x="88" y="42" text-anchor="middle">Inference</text>
+                <text x="88" y="74" text-anchor="middle" class="node-note">PyTorch | embeddings</text>
+              </g>
+
+              <g class="diagram-node small rose" transform="translate(830 70)">
+                <rect width="188" height="108" rx="10" />
+                <text x="94" y="42" text-anchor="middle">Benchmark</text>
+                <text x="94" y="74" text-anchor="middle" class="node-note">target hardware</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card">
+              <span>01</span>
+              <h3>Design from constraints</h3>
+              <p>
+                Latency, power, thermal headroom, memory bandwidth, and compute availability should
+                shape the runtime from the start, not become tuning work at the end.
+              </p>
+            </article>
+            <article class="craft-card">
+              <span>02</span>
+              <h3>Make coordination explicit</h3>
+              <p>
+                Device constellations need clear interfaces, state exchange, synchronization rules,
+                and fallback policies before AI workloads can feel seamless.
+              </p>
+            </article>
+            <article class="craft-card">
+              <span>03</span>
+              <h3>Benchmark what users feel</h3>
+              <p>
+                The numbers that matter are the ones users perceive: p95 latency, frame stability,
+                battery life, reliability, and graceful degradation under load.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="experience" class="section-pad work-section">
+          <div class="section-intro narrow">
+            <p class="eyebrow">Experience</p>
+            <h2>Multimodal inference, distributed runtime design, embedded Linux, Android, and performance-critical services.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-date">Mar 2025 - Present</span>
+              <div>
+                <h3>Software Engineer, Sprouts AI</h3>
+                <ul class="experience-list">
+                  <li>
+                    Built multimodal AI inference and retrieval pipelines in Python on Linux with
+                    PyTorch and embedding models, orchestrating workload distribution across CPU/GPU
+                    compute with latency- and power-aware routing policies that lifted
+                    recommendation accuracy 35% at sub-800ms p95.
+                  </li>
+                  <li>
+                    Designed coordination protocols and runtime interfaces for distributed agentic
+                    AI workflows spanning multiple model backends and devices, evaluating
+                    performance/throughput/power tradeoffs across heterogeneous compute.
+                  </li>
+                  <li>
+                    Operated production-scale distributed AI inference infrastructure with
+                    multi-tenant model serving on Kubernetes, horizontal autoscaling, canary release
+                    pipelines, and OpenTelemetry observability, sustaining 99.9% uptime across
+                    heterogeneous CPU/GPU pools while cutting tail latency 40% via Python
+                    performance tooling and C++ extensions on critical paths.
+                  </li>
+                  <li>
+                    Partnered with platform and AI engineers to integrate inference services into
+                    existing frameworks, documented optimized designs, and benchmarked end-to-end
+                    performance on target hardware.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">Aug 2023 - Mar 2025</span>
+              <div>
+                <h3>Software Engineer, Resilience Inc</h3>
+                <ul class="experience-list">
+                  <li>
+                    Engineered high-performance Linux backend services with cache-aware design and
+                    lock-free patterns, scaling to 500K+ monthly requests and reducing tail latency
+                    30% through system-level profiling and tuning.
+                  </li>
+                  <li>
+                    Built distributed event-driven microservices on Linux with Kafka and Redis,
+                    designing coordination protocols for state exchange across services and cutting
+                    production incidents 45% via root-cause debugging on complex system-level
+                    issues.
+                  </li>
+                  <li>
+                    Drove performance and CI/CD discipline across Docker/Kubernetes deployments
+                    with Prometheus/Grafana observability, applying throughput/latency/power
+                    tradeoff analysis to cut enterprise release cycles from 2 weeks to 2 days.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">Apr 2018 - Aug 2023</span>
+              <div>
+                <h3>Software Engineer / IT Project Manager, Tata Steel</h3>
+                <ul class="experience-list">
+                  <li>
+                    Built Android applications and embedded Linux microservices for 40K+ users on
+                    power-constrained mobile and edge platforms, applying hardware-software co-design
+                    across HW/FW/SW boundaries with system-level integration and benchmarking.
+                  </li>
+                  <li>
+                    Architected high-availability C++ microservices on Linux for industrial data
+                    pipelines, achieving 99.99% uptime and 40% faster API response times, and
+                    debugged complex system-level issues across heterogeneous devices.
+                  </li>
+                  <li>
+                    Led a 12-person cross-functional team across HW/FW/SW engineers, defining
+                    coordination interfaces and protocols, and driving full-SDLC discipline with
+                    rigorous code review, system benchmarking, and Git/JIRA/Confluence collaboration.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-pad passion-section">
+          <div class="section-intro narrow">
+            <p class="eyebrow">Engineering Habit</p>
+            <h2>What keeps me engaged is turning invisible runtime tradeoffs into clear design decisions.</h2>
+          </div>
+          <div class="ops-grid">
+            <div class="ops-card">
+              <h3>Sense</h3>
+              <p>Start with multimodal inputs, timing budgets, user context, and the device envelope.</p>
+            </div>
+            <div class="ops-card">
+              <h3>Route</h3>
+              <p>Choose where work runs based on latency, power, compute load, privacy, and reliability.</p>
+            </div>
+            <div class="ops-card">
+              <h3>Optimize</h3>
+              <p>Move hot paths into efficient C++ and profile memory, cache, scheduling, and IPC behavior.</p>
+            </div>
+            <div class="ops-card">
+              <h3>Prove</h3>
+              <p>Benchmark on target hardware and document the tradeoffs behind every runtime policy.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="section-pad projects-section">
+          <div class="section-intro narrow">
+            <p class="eyebrow">Selected Projects</p>
+            <h2>Projects with source links, demos where available, and systems-relevant engineering patterns.</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card feature-card">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Modern C++ feed handler with multicast UDP, SBE binary decoding, lock-free order
+                book reconstruction, zero-copy design, and microsecond tick-to-book measurement.
+              </p>
+              <span class="project-tags">C++ | Multicast UDP | Lock-Free</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card feature-card">
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Verilog/HDL processor with custom ISA, ALU, and control unit verified through
+                simulation testbenches and hardware-software co-design patterns.
+              </p>
+              <span class="project-tags">Verilog | SoC Thinking | Testbenches</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card feature-card">
+              <h3>Linux Character Device Driver</h3>
+              <p>
+                Linux kernel project in C implementing open/read/write/release/ioctl semantics and
+                validating low-level driver behavior with a kernel-facing test harness.
+              </p>
+              <span class="project-tags">C | Linux Kernel | Embedded</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>Experimental Operating System</h3>
+              <p>
+                Systems project exploring process management, memory concepts, low-level execution
+                flow, and kernel-facing programming.
+              </p>
+              <span class="project-tags">OS | Systems | Kernel Concepts</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>Real-time Stock Market Pipeline</h3>
+              <p>
+                Kafka and PySpark streaming pipeline with real-time aggregation, dashboard output,
+                and event-ingest reliability patterns.
+              </p>
+              <span class="project-tags">Kafka | Streaming | Throughput</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>AskMyStore</h3>
+              <p>
+                RAG-powered conversational app with structured integrations, REST APIs, webhooks,
+                and low-latency operational response patterns.
+              </p>
+              <span class="project-tags">RAG | APIs | Inference</span>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                Streamlit and LangChain agent with tool-calling, search integrations, prompt
+                iteration, and reference patterns for AI-assisted workflows.
+              </p>
+              <span class="project-tags">Python | Agents | Tool Calling</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>TradeSentinel</h3>
+              <p>
+                Trading dashboard focused on signal visibility, portfolio state, and decision-support
+                workflows that reward careful data handling and low-latency UI updates.
+              </p>
+              <span class="project-tags">Dashboard | Signals | Reliability</span>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Open demo</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>STRANGERS</h3>
+              <p>
+                Full-stack application demonstrating product thinking, collaborative user workflows,
+                and end-to-end delivery across application layers.
+              </p>
+              <span class="project-tags">Full Stack | Product | UX</span>
+              <div class="project-links">
+                <a class="project-link source-link" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="research" class="section-pad research-section">
+          <div class="section-intro narrow">
+            <p class="eyebrow">Publication &amp; Credentials</p>
+            <h2>Research habits that strengthen model evaluation and systems judgment.</h2>
+          </div>
+          <div class="publication-grid">
+            <article class="publication-card">
+              <h3>A Comparative Study of Movie Recommendation Systems</h3>
+              <p>
+                IEEE publication comparing collaborative, content-based, and hybrid models with
+                feature engineering and improved error functions.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Open paper</a>
+                <a class="project-link source-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </article>
+            <article class="publication-card">
+              <h3>Certificate</h3>
+              <p>
+                Supporting credential linked for quick review alongside the portfolio, publication,
+                and systems project work.
+              </p>
+              <div class="project-links">
+                <a class="project-link demo-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">View certificate</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="closing-band" aria-label="Portfolio closing statement">
+          <div>
+            <p class="eyebrow">How I Like To Build</p>
+            <h2>Measure the constraint, design the runtime, optimize the hot path, and document the tradeoff.</h2>
+          </div>
+          <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">View GitHub</a>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
